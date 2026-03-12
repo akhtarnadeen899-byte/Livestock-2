@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lindenhof Livestock | Premium Farm Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo-icon">🌿</div>
+                <h1>Lindenhof</h1>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-item active" data-view="dashboard">
+                    <span class="icon">📊</span> Dashboard
+                </button>
+                <button class="nav-item" data-view="herd">
+                    <span class="icon">🐄</span> My Herd
+                </button>
+                <button class="nav-item" data-view="medical">
+                    <span class="icon">💉</span> Medical Hub
+                </button>
+                <button class="nav-item" data-view="breeding">
+                    <span class="icon">🧬</span> Breeding
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <p>GitHub Test Version v1.0</p>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="search-bar">
+                    <span>🔍</span>
+                    <input type="text" placeholder="Search by Tag ID or Name..." id="main-search">
+                </div>
+                <div class="user-profile">
+                    <div class="status-indicator">Online</div>
+                    <div class="avatar">👨‍🌾</div>
+                </div>
+            </header>
+
+            <section id="content-viewport">
+                <!-- Views will be injected here via JS -->
+                 <div class="loader">Loading your farm...</div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <div id="modal-container" class="modal-overlay hidden">
+        <div class="modal-content glass">
+            <header class="modal-header">
+                <h2 id="modal-title">New Record</h2>
+                <button id="close-modal">✕</button>
+            </header>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
